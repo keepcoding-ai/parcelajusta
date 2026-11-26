@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcela Justa · Descubra se você paga juros abusivos no seu financiamento</title>
+<meta name="description" content="Descubra em 1 minuto, de graça, se você está pagando juros demais no financiamento do seu carro, moto, caminhão ou ônibus. Compare com a média oficial do Banco Central.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parcela Justa · Você paga juros demais no financiamento?">
+<meta property="og:description" content="Descubra em 1 minuto se você paga juros demais. Grátis, direto no celular.">
+<meta property="og:image" content="https://keepcoding-ai.github.io/parcelajusta/og-parcelajusta.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parcela Justa: descubra em 1 minuto se você paga juros demais.">
+<meta property="og:image" content="https://keepcoding-ai.github.io/parcelajusta/og-parcelajusta-sq.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Parcela Justa">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16110e;--bg2:#1e1713;--card:#261d18;--card2:#2e231d;--line:rgba(255,230,210,.13);--text:#f7efe9;--muted:#c8b7ab;--peach:#ffd2b0;--accent:#e8684a;--accent2:#f07d5f;--red:#e03b3b;--red2:#f04c4c;--green:#25a85a;--green2:#2dbd67;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.55;overflow-x:hidden;padding-bottom:84px}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.brand svg{width:34px;height:34px;flex:none}
+.top nav a{font-size:14px;font-weight:600;text-decoration:none;margin-left:18px;opacity:.85}
+.top nav a:hover{color:var(--peach)}
+/* hero */
+.hero{padding:34px 0 56px;background:radial-gradient(ellipse at 80% 0%,rgba(232,104,74,.25),transparent 60%),radial-gradient(ellipse at 0% 100%,rgba(255,210,176,.06),transparent 50%)}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(31px,6.2vw,60px);line-height:1.06;letter-spacing:-.035em;font-weight:800;margin:14px 0 16px;max-width:900px}
+h1 span{display:block;color:var(--peach)}
+.sub{font-size:clamp(17px,2vw,21px);color:#ebdfd6;max-width:640px}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px;max-width:760px}
+.door{display:flex;align-items:center;gap:14px;padding:20px 22px;border-radius:20px;text-decoration:none;font-weight:800;font-size:18px;line-height:1.25;border:0;cursor:pointer;font-family:inherit;color:#fff;transition:transform .25s var(--ease),box-shadow .25s,background .2s;text-align:left}
+.door .em{font-size:28px;flex:none}
+.door small{display:block;font-weight:500;font-size:13.5px;opacity:.85;margin-top:3px}
+.door.analyze{background:var(--accent);box-shadow:0 14px 34px -10px rgba(232,104,74,.7)}
+.door.analyze:hover{background:var(--accent2);transform:translateY(-2px)}
+.door.sos{background:var(--red);box-shadow:0 14px 34px -10px rgba(224,59,59,.7)}
+.door.sos:hover{background:var(--red2);transform:translateY(-2px)}
+.door:active{transform:scale(.98)}
+.proof{margin-top:22px;display:flex;gap:12px;align-items:flex-start;max-width:640px;background:rgba(255,210,176,.07);border:1px solid rgba(255,210,176,.18);border-radius:16px;padding:14px 16px;font-size:15px;color:#efe2d8}
+.proof b{color:var(--peach)}
+.chips{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:18px;font-size:14px;color:var(--muted)}
+.chips span::before{content:"✓ ";color:var(--green2);font-weight:800}
+/* sections */
+section{padding:72px 0}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent2)}
+h2{font-size:clamp(27px,4vw,42px);line-height:1.12;letter-spacing:-.03em;font-weight:800;margin:8px 0 12px}
+.lead{color:var(--muted);font-size:17px;max-width:640px}
+/* form */
+.formcard{margin-top:28px;background:linear-gradient(165deg,#34231b 0%,#241a15 70%);border:1px solid rgba(232,104,74,.45);border-radius:26px;padding:28px;box-shadow:0 30px 80px -34px rgba(232,104,74,.5);max-width:760px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.full{grid-column:1/-1}
+label.l,.l{display:block;font-weight:700;font-size:15px;margin-bottom:7px}
+.hint{font-weight:500;color:var(--muted);font-size:13px}
+input[type=text],input[type=tel],input[type=date],input[type=number]{width:100%;font:inherit;font-size:17px;color:var(--text);background:rgba(0,0,0,.25);border:1.5px solid var(--line);border-radius:14px;padding:14px 15px;min-height:52px;transition:border-color .2s,box-shadow .2s}
+input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(232,104,74,.2)}
+input.bad{border-color:var(--red2)}
+.vt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.vt label{cursor:pointer}
+.vt input{position:absolute;opacity:0;pointer-events:none}
+.vt span{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:14px;border:1.5px solid var(--line);background:rgba(0,0,0,.2);font-size:14px;font-weight:600;transition:all .2s var(--ease)}
+.vt svg{width:38px;height:38px;color:var(--peach)}
+.vt input:checked+span{border-color:var(--accent);background:rgba(232,104,74,.16)}
+.vt input:focus-visible+span{box-shadow:0 0 0 4px rgba(232,104,74,.3)}
+.seg{display:flex;gap:10px}
+.seg label{flex:1;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;padding:13px;border-radius:14px;border:1.5px solid var(--line);font-weight:700;background:rgba(0,0,0,.2)}
+.seg input:checked+span{border-color:var(--accent);background:rgba(232,104,74,.16)}
+.seg input:focus-visible+span{box-shadow:0 0 0 4px rgba(232,104,74,.3)}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#e6d8cd;cursor:pointer}
+.consent input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--accent)}
+.err{color:#ff9a8a;font-size:14.5px;font-weight:600;min-height:1.2em}
+.big{display:block;width:100%;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:18px;color:#fff;padding:19px 20px;border-radius:18px;text-align:center;text-decoration:none;transition:transform .2s var(--ease),background .2s,box-shadow .25s}
+.big:active{transform:scale(.98)}
+.big.orange{background:var(--accent);box-shadow:0 12px 30px -10px rgba(232,104,74,.7)}
+.big.orange:hover{background:var(--accent2)}
+.big.green{background:var(--green);box-shadow:0 12px 30px -10px rgba(37,168,90,.7)}
+.big.green:hover{background:var(--green2)}
+.big.red{background:var(--red);box-shadow:0 12px 30px -10px rgba(224,59,59,.7)}
+.big.red:hover{background:var(--red2)}
+.safe{text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+/* result */
+#result{display:none;margin-top:26px;border-top:1px dashed rgba(255,210,176,.3);padding-top:24px}
+#result.show{display:block;animation:pop .6s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rate{font-size:clamp(26px,5vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.rate small{display:block;font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0;margin-top:4px}
+.bars{margin:20px 0;display:grid;gap:12px}
+.bar .lab{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:5px}
+.bar .track{height:16px;border-radius:99px;background:rgba(255,255,255,.07);overflow:hidden}
+.bar .fill{height:100%;border-radius:99px;width:0;transition:width 1s var(--ease)}
+.bar.you .fill{background:linear-gradient(90deg,var(--accent),var(--red2))}
+.bar.you.ok .fill{background:linear-gradient(90deg,#3fae6a,var(--green2))}
+.bar.avg .fill{background:#8d7a6e}
+.extra{background:rgba(224,59,59,.12);border:1px solid rgba(240,76,76,.35);border-radius:16px;padding:16px 18px;margin-bottom:14px}
+.extra .n{font-size:clamp(28px,6vw,40px);font-weight:800;color:#ff8f7d;letter-spacing:-.03em;line-height:1.1}
+.extra.ok{background:rgba(37,168,90,.1);border-color:rgba(45,189,103,.35)}
+.msg{font-size:17px;font-weight:600;margin-bottom:18px}
+.ready{text-align:center;font-weight:700;color:var(--peach);margin-bottom:10px}
+/* sos */
+.sos-sec{background:linear-gradient(180deg,#2a1513,#1d1311);border-top:1px solid rgba(240,76,76,.3);border-bottom:1px solid rgba(240,76,76,.3)}
+.sos-sec .kicker{color:#ff8f7d}
+.sos-card{border-color:rgba(240,76,76,.5);background:linear-gradient(165deg,#371a17,#241513);box-shadow:0 30px 80px -34px rgba(224,59,59,.55)}
+.sos-card input:focus{border-color:var(--red2);box-shadow:0 0 0 4px rgba(240,76,76,.2)}
+.sos-card .consent input{accent-color:var(--red)}
+.alert{display:flex;gap:12px;background:rgba(240,76,76,.12);border-radius:14px;padding:14px 16px;margin-top:18px;font-size:15.5px;max-width:760px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px;list-style:none;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:14px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps p{color:var(--muted);font-size:15px}
+.alone{background:var(--bg2);text-align:center}
+.alone h2,.alone .lead{margin-left:auto;margin-right:auto}
+.alone .icons{display:flex;justify-content:center;gap:22px;color:var(--peach);margin-bottom:18px}
+.alone .icons svg{width:46px;height:46px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px auto 0;max-width:860px;text-align:left}
+.pillars div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.pillars b{display:block;margin-bottom:4px}
+.pillars p{color:var(--muted);font-size:15px}
+/* faq */
+.faq-list{margin-top:30px;max-width:780px;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:16.5px;padding:18px 30px 18px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:14px;font-size:24px;color:var(--accent2);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:18px;font-size:15.5px}
+.final{text-align:center}
+.final .cta2{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:620px;margin:26px auto 0}
+footer{padding:36px 0 30px;text-align:center;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line)}
+footer .tech{margin-top:10px;font-size:12px;opacity:.7}
+/* sticky mobile CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(22,17,14,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:14px 8px;border-radius:14px;color:#fff}
+.sticky .a1{background:var(--accent);flex:1.3}
+.sticky .a2{background:var(--red)}
+@media (max-width:760px){
+  .top nav{display:none}
+  .doors,.fgrid,.steps,.pillars,.final .cta2{grid-template-columns:1fr}
+  .formcard{padding:22px 16px;border-radius:22px}
+  .vt{grid-template-columns:repeat(2,1fr)}
+  section{padding:56px 0}
+  .sticky{display:flex}
+}
+@media (min-width:761px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-car" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 40v-8l6-12h28l10 12h4v8"/><path d="M14 32h38"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/><path d="M23 42h18"/></symbol>
+    <symbol id="i-moto" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="42" r="8"/><circle cx="50" cy="42" r="8"/><path d="M14 42l12-14h12l12 14"/><path d="M38 28l-4-8h8"/><path d="M24 28h-8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 42V16h34v26"/><path d="M38 24h12l8 10v8h-4"/><circle cx="14" cy="44" r="5"/><circle cx="46" cy="44" r="5"/><path d="M19 44h22"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="52" height="28" rx="5"/><path d="M6 28h52M18 14v14M32 14v14M46 14v14"/><circle cx="17" cy="45" r="5"/><circle cx="47" cy="45" r="5"/></symbol>
+    <symbol id="logo" viewBox="0 0 64 64"><path d="M32 4l24 9v17c0 15-10 26-24 30C18 56 8 45 8 30V13z" fill="#e8684a"/><path d="M32 4l24 9v17c0 15-10 26-24 30z" fill="#c9533a"/><path d="M17 38v-4l3.5-7h23l5 7h1.5v4" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22.5" cy="39" r="3.3" fill="#fff"/><circle cx="41.5" cy="39" r="3.3" fill="#fff"/><path d="M22 18h20M32 15v6" stroke="#ffd2b0" stroke-width="3" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a class="brand" href="#"><svg><use href="#logo"/></svg>Parcela Justa</a>
+  <nav><a href="#analise">Analisar</a><a href="#como">Como funciona</a><a href="#faq">Dúvidas</a><a href="#socorro" style="color:#ff8f7d">Socorro</a></nav>
+</header>
+
+<section class="hero" style="padding-top:26px">
+  <div class="wrap">
+    <p class="eyebrow">Análise gratuita · carro, moto, caminhão e ônibus</p>
+    <h1>Seu financiamento pode estar te cobrando juros abusivos.<span>Descubra em 1 minuto. Grátis.</span></h1>
+    <p class="sub">Descubra em 1 minuto se você está pagando juros demais no seu financiamento — com a média oficial do Banco Central como régua.</p>
+    <div class="doors">
+      <a class="door analyze" href="#analise"><span class="em">🔎</span><span>Analisar meu financiamento<small>Resultado na hora, no seu celular</small></span></a>
+      <a class="door sos" href="#socorro"><span class="em">🚨</span><span>Socorro! Meu veículo foi apreendido<small>Os prazos são curtos. Aja agora.</small></span></a>
+    </div>
+    <div class="proof"><span>📊</span><p>Média oficial do Banco Central para veículos: <b><span class="avgA">26,18%</span> ao ano</b> (set/2026). Muita gente paga bem mais.</p></div>
+    <div class="chips"><span>Grátis</span><span>Sem cadastro para calcular</span><span>Não somos banco</span></div>
+  </div>
+</section>
+
+<section id="analise" style="padding-top:20px">
+  <div class="wrap">
+    <p class="kicker">Análise em 1 minuto</p>
+    <h2>Quanto de juros você está pagando de verdade?</h2>
+    <p class="lead">Pegue o carnê ou o app do banco. São só 4 números.</p>
+    <form class="formcard" id="fa" novalidate>
+      <div class="fgrid">
+        <div class="full">
+          <span class="l">Tipo de veículo</span>
+          <div class="vt" role="radiogroup" aria-label="Tipo de veículo">
+            <label><input type="radio" name="tipo" value="Carro" checked><span><svg><use href="#i-car"/></svg>Carro</span></label>
+            <label><input type="radio" name="tipo" value="Moto"><span><svg><use href="#i-moto"/></svg>Moto</span></label>
+            <label><input type="radio" name="tipo" value="Caminhão"><span><svg><use href="#i-truck"/></svg>Caminhão</span></label>
+            <label><input type="radio" name="tipo" value="Ônibus"><span><svg><use href="#i-bus"/></svg>Ônibus</span></label>
+          </div>
+        </div>
+        <div class="full"><label class="l" for="fin">Financeira / banco</label><input type="text" id="fin" list="bancos" placeholder="Ex.: Aymoré/Santander" autocomplete="off"></div>
+        <div><label class="l" for="pv">Valor financiado <span class="hint">(sem a entrada)</span></label><input type="text" id="pv" class="money" inputmode="numeric" placeholder="R$ 0,00"></div>
+        <div><label class="l" for="pmt">Valor da parcela</label><input type="text" id="pmt" class="money" inputmode="numeric" placeholder="R$ 0,00"></div>
+        <div><label class="l" for="n">Total de parcelas</label><input type="number" id="n" inputmode="numeric" min="2" max="120" placeholder="Ex.: 48"></div>
+        <div>
+          <span class="l">Parcelas em atraso?</span>
+          <div class="seg"><label><input type="radio" name="atraso" value="nao" checked><span>Não</span></label><label><input type="radio" name="atraso" value="sim"><span>Sim</span></label></div>
+        </div>
+        <div class="full" id="qtdBox" hidden><label class="l" for="qtd">Quantas parcelas estão atrasadas?</label><input type="number" id="qtd" inputmode="numeric" min="1" max="120" placeholder="Ex.: 3"></div>
+        <div><label class="l" for="nome">Seu nome</label><input type="text" id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?"></div>
+        <div><label class="l" for="wa">WhatsApp</label><input type="tel" id="wa" class="phone" inputmode="numeric" autocomplete="tel" placeholder="(00) 00000-0000"></div>
+        <label class="consent full"><input type="checkbox" id="lgpd">Autorizo receber o resultado e o contato pelo WhatsApp (LGPD).</label>
+        <p class="err full" id="errA" role="alert"></p>
+        <div class="full"><button class="big orange" type="submit">Ver meu resultado agora</button><p class="safe">🔒 O cálculo é feito aqui no seu celular. Nada é enviado sem você tocar em enviar.</p></div>
+      </div>
+
+      <div id="result" aria-live="polite">
+        <p class="eyebrow" style="margin-bottom:6px">Seu resultado</p>
+        <p class="rate" id="rRate"></p>
+        <div class="bars">
+          <div class="bar you" id="bYou"><div class="lab"><span>Sua taxa</span><span id="lYou"></span></div><div class="track"><div class="fill"></div></div></div>
+          <div class="bar avg"><div class="lab"><span>Média do Banco Central</span><span id="lAvg"></span></div><div class="track"><div class="fill" id="fAvg"></div></div></div>
+        </div>
+        <div class="extra" id="rExtra"></div>
+        <p class="msg" id="rMsg"></p>
+        <p class="ready">Sua análise está pronta. Toque para enviar pelo WhatsApp.</p>
+        <a class="big green" id="sendA" href="#" target="_blank" rel="noopener">Quero que um especialista analise meu caso →</a>
+        <p class="safe">Resultado estimado. A análise completa é feita por um especialista com o seu contrato.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="socorro" class="sos-sec">
+  <div class="wrap">
+    <p class="kicker">🚨 Veículo apreendido</p>
+    <h2>Calma. Ainda dá tempo de agir.</h2>
+    <p class="lead" style="color:#ead6cf">Depois da apreensão, os prazos são curtos — e quanto antes você buscar orientação, mais opções tem. Mande seus dados e um especialista fala com você pelo WhatsApp.</p>
+    <form class="formcard sos-card" id="fs" novalidate>
+      <div class="fgrid">
+        <div><label class="l" for="sNome">Seu nome</label><input type="text" id="sNome" autocomplete="given-name"></div>
+        <div><label class="l" for="sWa">WhatsApp</label><input type="tel" id="sWa" class="phone" inputmode="numeric" autocomplete="tel" placeholder="(00) 00000-0000"></div>
+        <div><label class="l" for="sCid">Cidade</label><input type="text" id="sCid" autocomplete="address-level2" placeholder="Ex.: Juiz de Fora - MG"></div>
+        <div><label class="l" for="sData">Data da apreensão</label><input type="date" id="sData"></div>
+        <div class="full">
+          <span class="l">Tipo de veículo</span>
+          <div class="vt" role="radiogroup" aria-label="Tipo de veículo">
+            <label><input type="radio" name="sTipo" value="Carro" checked><span><svg><use href="#i-car"/></svg>Carro</span></label>
+            <label><input type="radio" name="sTipo" value="Moto"><span><svg><use href="#i-moto"/></svg>Moto</span></label>
+            <label><input type="radio" name="sTipo" value="Caminhão"><span><svg><use href="#i-truck"/></svg>Caminhão</span></label>
+            <label><input type="radio" name="sTipo" value="Ônibus"><span><svg><use href="#i-bus"/></svg>Ônibus</span></label>
+          </div>
+        </div>
+        <div class="full"><label class="l" for="sFin">Financeira <span class="hint">(opcional)</span></label><input type="text" id="sFin" list="bancos" autocomplete="off"></div>
+        <label class="consent full"><input type="checkbox" id="sLgpd">Autorizo o contato pelo WhatsApp sobre o meu caso (LGPD).</label>
+        <p class="err full" id="errS" role="alert"></p>
+        <div class="full"><button class="big red" type="submit">Pedir ajuda urgente pelo WhatsApp →</button><p class="safe">Abre o seu WhatsApp com a mensagem pronta. Você é quem envia.</p></div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <p class="kicker">Como funciona</p>
+    <h2>Três passos. Nenhum papel.</h2>
+    <ol class="steps">
+      <li><b>Preenche em 1 minuto</b><p>Valor financiado, parcela e prazo. Está tudo no carnê ou no app do banco.</p></li>
+      <li><b>Vê o resultado na hora</b><p>Sua taxa real, lado a lado com a média oficial, e quanto isso pesa no seu bolso.</p></li>
+      <li><b>Um especialista te chama</b><p>Se você quiser, envia a análise pelo WhatsApp e alguém olha o seu caso com calma.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alone">
+  <div class="wrap">
+    <div class="icons" aria-hidden="true"><svg><use href="#i-car"/></svg><svg><use href="#i-moto"/></svg><svg><use href="#i-truck"/></svg><svg><use href="#i-bus"/></svg></div>
+    <h2>Você não está sozinho</h2>
+    <p class="lead">Milhões de brasileiros financiam veículos e muitos enfrentam atraso. Não é vergonha — é a vida. Informação é o primeiro passo.</p>
+    <div class="pillars">
+      <div><b>📏 Régua oficial</b><p>Comparamos com a média publicada pelo Banco Central, não com achismo.</p></div>
+      <div><b>🤝 Sem julgamento</b><p>Atrasou? Acontece. Aqui a conversa é sobre o que dá para fazer.</p></div>
+      <div><b>🛡️ Independente</b><p>Não somos banco nem financeira. Estamos do seu lado da mesa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="kicker">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <div class="faq-list">
+      <details><summary>É grátis?</summary><p>Sim. O cálculo é gratuito e você vê o resultado na hora, sem pagar nada.</p></details>
+      <details><summary>Meus dados ficam seguros?</summary><p>O cálculo acontece no seu próprio celular. Seus dados só chegam até nós se você tocar em enviar pelo WhatsApp, e são usados apenas para te responder, conforme a LGPD.</p></details>
+      <details><summary>O cálculo é confiável?</summary><p>É uma estimativa feita pela fórmula de juros usada nos financiamentos (tabela Price), comparada com a média oficial do Banco Central. A análise completa é feita por um especialista com o seu contrato em mãos.</p></details>
+      <details><summary>Atrasei. O banco já pode tomar meu veículo?</summary><p>Em geral, a busca e apreensão depende de notificação do atraso e de decisão da Justiça. Mas pode acontecer com poucas parcelas atrasadas, por isso procure orientação rápido.</p></details>
+      <details><summary>E se meu veículo já foi apreendido?</summary><p>Use o botão <a href="#socorro" style="color:#ff8f7d;font-weight:700">Socorro</a>. Depois da apreensão os prazos são curtos, e cada dia conta.</p></details>
+      <details><summary>Vocês são do banco?</summary><p>Não. A Parcela Justa é independente de bancos e financeiras.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" style="padding-top:20px">
+  <div class="wrap">
+    <h2>Um minuto agora pode pesar menos no seu bolso depois.</h2>
+    <div class="cta2">
+      <a class="big orange" href="#analise">🔎 Analisar grátis</a>
+      <a class="big red" href="#socorro">🚨 Socorro</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Parcela Justa · Análise gratuita de financiamento de veículos · Resultado estimado, não substitui a análise do contrato por um especialista. · Seus dados são usados só para te responder (LGPD).</p>
+    <p class="tech">Tecnologia KeepCoding</p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="a1" href="#analise">🔎 Analisar grátis</a><a class="a2" href="#socorro">🚨 Socorro</a></div>
+
+<datalist id="bancos">
+  <option value="Aymoré/Santander"><option value="BV"><option value="Itaú"><option value="Bradesco"><option value="Banco do Brasil"><option value="Caixa"><option value="Pan"><option value="Omni"><option value="Safra"><option value="Volkswagen"><option value="GM/Chevrolet"><option value="Toyota"><option value="Honda"><option value="Yamaha"><option value="Mercedes-Benz"><option value="Mercedes/Banco Mercedes"><option value="Volvo"><option value="Scania"><option value="Outra">
+</datalist>
+
+<script>
+// ===== Configuração =====
+const MEDIA_ANUAL = 0.2618; // fonte: Banco Central, série 20749, set/2026
+const WHATS = "5532999430013";
+// ========================
+const MEDIA_MENSAL = Math.pow(1 + MEDIA_ANUAL, 1/12) - 1;
+const $ = id => document.getElementById(id);
+const pct = (x, d=2) => (x*100).toLocaleString("pt-BR", {minimumFractionDigits:d, maximumFractionDigits:d}) + "%";
+const brl = v => v.toLocaleString("pt-BR", {style:"currency", currency:"BRL"});
+document.querySelectorAll(".avgA").forEach(e => e.textContent = pct(MEDIA_ANUAL));
+
+// Máscaras
+document.querySelectorAll(".money").forEach(el => el.addEventListener("input", () => {
+  const d = el.value.replace(/\D/g, "").slice(0, 11);
+  el.value = d ? brl(parseInt(d, 10) / 100) : "";
+}));
+document.querySelectorAll(".phone").forEach(el => el.addEventListener("input", () => {
+  const d = el.value.replace(/\D/g, "").slice(0, 11);
+  let v = d;
+  if (d.length > 2) v = "(" + d.slice(0,2) + ") " + d.slice(2);
+  if (d.length > 7) v = "(" + d.slice(0,2) + ") " + d.slice(2,7) + "-" + d.slice(7);
+  el.value = v;
+}));
+const money = el => parseInt(el.value.replace(/\D/g, "") || "0", 10) / 100;
+const phoneOk = el => el.value.replace(/\D/g, "").length >= 10;
+document.querySelectorAll('input[name=atraso]').forEach(r => r.addEventListener("change", () => { $("qtdBox").hidden = document.querySelector('input[name=atraso]:checked').value !== "sim"; }));
+
+// Tabela Price: PMT = PV·i / (1 − (1+i)^−n)
+const pmtFor = (pv, i, n) => i === 0 ? pv / n : pv * i / (1 - Math.pow(1 + i, -n));
+function taxaMensal(pv, pmt, n) {
+  let lo = 0, hi = 0.20;
+  if (pmt * n <= pv || pmtFor(pv, hi, n) < pmt) return null;
+  for (let k = 0; k < 200; k++) { const mid = (lo + hi) / 2; if (pmtFor(pv, mid, n) > pmt) hi = mid; else lo = mid; }
+  return (lo + hi) / 2;
+}
+
+function fail(errEl, msg, el) {
+  errEl.textContent = msg;
+  document.querySelectorAll(".bad").forEach(x => x.classList.remove("bad"));
+  if (el) { el.classList.add("bad"); el.focus(); }
+  return false;
+}
+
+$("fa").addEventListener("submit", ev => {
+  ev.preventDefault();
+  const err = $("errA"); const pv = money($("pv")), pmt = money($("pmt")), n = parseInt($("n").value, 10);
+  const atraso = document.querySelector('input[name=atraso]:checked').value === "sim";
+  const qtd = parseInt($("qtd").value, 10);
+  if (!(pv >= 1000)) return fail(err, "Informe o valor financiado (sem a entrada).", $("pv"));
+  if (!(pmt > 0)) return fail(err, "Informe o valor da parcela.", $("pmt"));
+  if (!(n >= 2 && n <= 120)) return fail(err, "Informe o total de parcelas (entre 2 e 120).", $("n"));
+  if (pmt * n <= pv) return fail(err, "A parcela vezes o número de parcelas ficou menor que o valor financiado. Confira os valores, por favor.", $("pmt"));
+  if (atraso && !(qtd >= 1)) return fail(err, "Quantas parcelas estão atrasadas?", $("qtd"));
+  if (!$("nome").value.trim()) return fail(err, "Diga como podemos te chamar.", $("nome"));
+  if (!phoneOk($("wa"))) return fail(err, "Confira o seu WhatsApp com DDD.", $("wa"));
+  if (!$("lgpd").checked) return fail(err, "Marque a autorização para receber o resultado.", $("lgpd"));
+  const i = taxaMensal(pv, pmt, n);
+  if (i === null) return fail(err, "Esses valores parecem fora do comum (juros acima de 20% ao mês). Confira se digitou certo.", $("pmt"));
+  fail(err, "");
+
+  const a = Math.pow(1 + i, 12) - 1;
+  const totalPago = pmt * n, totalMedia = pmtFor(pv, MEDIA_MENSAL, n);
+  const aMais = totalPago - totalMedia * n;
+  const dif = a / MEDIA_ANUAL - 1;
+
+  $("rRate").innerHTML = "Sua taxa: " + pct(a) + " ao ano<small>(" + pct(i) + " ao mês)</small>";
+  $("lYou").textContent = pct(a) + " a.a."; $("lAvg").textContent = pct(MEDIA_ANUAL) + " a.a.";
+  const max = Math.max(a, MEDIA_ANUAL) * 1.08;
+  const ex = $("rExtra"), msg = $("rMsg"), bYou = $("bYou");
+  if (dif > 0.10) {
+    bYou.classList.remove("ok");
+    ex.className = "extra";
+    ex.innerHTML = "Você pode estar pagando cerca de<div class='n'>" + brl(aMais) + " a mais</div>ao longo do contrato, comparado com a média do mercado.";
+    msg.textContent = "⚠️ Seus juros estão " + pct(dif, 0) + " acima da média do mercado. Vale uma análise do seu contrato.";
+  } else if (dif >= -0.10) {
+    bYou.classList.add("ok"); ex.className = "extra ok";
+    ex.innerHTML = "Diferença para a média ao longo do contrato: <b>" + brl(Math.abs(aMais)) + (aMais >= 0 ? " a mais" : " a menos") + "</b>.";
+    msg.textContent = "Seus juros estão próximos da média. Ainda assim, se há parcelas em atraso, vale entender suas opções.";
+  } else {
+    bYou.classList.add("ok"); ex.className = "extra ok";
+    ex.innerHTML = "Boa notícia: sua taxa está abaixo da média do mercado.";
+    msg.textContent = "Seus juros estão abaixo da média — ótimo. Se há parcelas em atraso ou alguma cobrança que você não entende, vale tirar a dúvida.";
+  }
+  const tipo = document.querySelector('input[name=tipo]:checked').value;
+  const txt = "Olá! Fiz a análise no Parcela Justa.\n\n" +
+    "Nome: " + $("nome").value.trim() + "\nWhatsApp: " + $("wa").value +
+    "\nVeículo: " + tipo + "\nFinanceira: " + ($("fin").value.trim() || "não informada") +
+    "\nValor financiado: " + brl(pv) + "\nParcela: " + brl(pmt) + " x " + n +
+    "\nEm atraso: " + (atraso ? "Sim, " + qtd + " parcela(s)" : "Não") +
+    "\n\nTaxa calculada: " + pct(a) + " ao ano (" + pct(i) + " ao mês)" +
+    "\nMédia BCB: " + pct(MEDIA_ANUAL) + " ao ano" +
+    "\nDiferença estimada no contrato: " + brl(aMais) +
+    "\n\nQuero que um especialista analise meu caso.";
+  $("sendA").href = "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(txt);
+  const r = $("result"); r.classList.remove("show"); void r.offsetWidth; r.classList.add("show");
+  bYou.querySelector(".fill").style.width = "0"; $("fAvg").style.width = "0";
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    bYou.querySelector(".fill").style.width = (a / max * 100) + "%";
+    $("fAvg").style.width = (MEDIA_ANUAL / max * 100) + "%";
+  }));
+  r.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+});
+
+$("fs").addEventListener("submit", ev => {
+  ev.preventDefault();
+  const err = $("errS");
+  if (!$("sNome").value.trim()) return fail(err, "Diga o seu nome.", $("sNome"));
+  if (!phoneOk($("sWa"))) return fail(err, "Confira o seu WhatsApp com DDD.", $("sWa"));
+  if (!$("sCid").value.trim()) return fail(err, "Informe a sua cidade.", $("sCid"));
+  if (!$("sData").value) return fail(err, "Informe a data da apreensão (pode ser aproximada).", $("sData"));
+  if (!$("sLgpd").checked) return fail(err, "Marque a autorização de contato.", $("sLgpd"));
+  fail(err, "");
+  const d = $("sData").value.split("-").reverse().join("/");
+  const txt = "🚨 URGENTE – veículo apreendido\n\n" +
+    "Nome: " + $("sNome").value.trim() + "\nWhatsApp: " + $("sWa").value + "\nCidade: " + $("sCid").value.trim() +
+    "\nData da apreensão: " + d + "\nVeículo: " + document.querySelector('input[name=sTipo]:checked').value +
+    "\nFinanceira: " + ($("sFin").value.trim() || "não informada") + "\n\nPreciso de ajuda.";
+  window.open("https://wa.me/" + WHATS + "?text=" + encodeURIComponent(txt), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
