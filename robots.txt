@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://keepcoding-ai.github.io/parcelajusta/sitemap.xml
